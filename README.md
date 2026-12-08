@@ -9,9 +9,9 @@
 
 ## English
 
-A transparent, budget-controlled **research reproduction in progress** of the ACAG hybrid in Sheng, Xu & Xu (2022), *Simulation of Traveling Salesman Path Planning Based on Ant Colony Algorithm and Genetic Algorithm*, *Computer Simulation* 39(12), 398–402. This is a **paper-inspired implementation with documented deviations**, not a claim of exact numerical replication.
+An independent implementation of the ACA–GA hybrid TSP method described in Sheng, Xu & Xu (2022), *Simulation of Traveling Salesman Path Planning Based on Ant Colony Algorithm and Genetic Algorithm*, *Computer Simulation* 39(12), 398–402. Differences from the paper are documented; its numerical results have not been exactly replicated.
 
-**v0.3.0 research verdict:** *2-opt is useful only when applied at an appropriate phase; a stronger GA mutation alone has not established an advantage over ACA.* In a 12-seed exploratory pilot, ACA at 75% budget followed by 2-opt produced a modest improvement on both tested datasets. The ACAG 75%-switch 2-opt variant was slightly better than ACA on `berlin52`, but its paired interval includes zero. These are **method-development results**, not statistically confirmed superiority or unseen-instance generalization. Earlier results and caveats remain below.
+**v0.3.0 experiment:** *2-opt is useful only when applied at an appropriate phase; a stronger GA mutation alone has not established an advantage over ACA.* In a 12-seed exploratory pilot, ACA at 75% budget followed by 2-opt produced a modest improvement on both tested datasets. The ACAG 75%-switch 2-opt variant was slightly better than ACA on `berlin52`, but its paired interval includes zero. These are **method-development results**, not statistically confirmed superiority or unseen-instance generalization. Earlier results and caveats remain below.
 
 ### Algorithm
 
