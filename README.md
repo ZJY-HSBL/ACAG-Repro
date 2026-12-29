@@ -73,6 +73,9 @@ v0.1.0 charged **one evaluation per GA offspring**, yet the improving adjacent-s
 
 In v0.2.0, **every evaluation of a complete tour, including each local-search candidate, consumes exactly one budget unit**. Previously evaluated ACA archive tours remain available for GA transfer without repeating their objective evaluation. Each v0.2.0 trial uses **1,000 full-tour objective evaluations**, including GA initialization and mutation, with a common population capacity of 20. The old v0.1.0 evidence is preserved as a historical exploratory artifact and **must not be compared across versions as an apples-to-apples algorithm change**.
 
+<details>
+<summary>Supplementary v0.2.0 paired-seed results</summary>
+
 ### v0.2.0 experiments — 30 new paired seeds
 
 Two TSPLIB benchmarks × seeds **100–129** × seven treatments = **420 complete optimization runs**. All treatments use 1,000 charged objective evaluations per run; lower path length is better. The instances are reused during method development, so **all findings remain exploratory**.
@@ -114,6 +117,8 @@ Key observations:
 5. **No empirical evidence yet supports ACAG's superiority on unseen instances.** Multiple intervals and Holm-adjusted sign-flip Monte Carlo test results are archived, but repeated examination of the same two problems can bias method selection. No confirmatory claim is made.
 
 This changes the next research question: **Does stronger yet evaluation-budgeted GA local search or a bidirectional pheromone/genotype feedback mechanism add anything over simply spending all the budget on ACA?** Future work should first run a *separately scoped* operator ablation, then freeze the chosen method and test it on unseen TSPLIB instances, with multi-budget and wall-clock comparisons. Do not retrofit the post-hoc winner into a “validated” method.
+
+</details>
 
 ### Reproduce
 
